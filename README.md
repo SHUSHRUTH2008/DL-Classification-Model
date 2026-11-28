@@ -172,15 +172,15 @@ print(f'Actual class for sample input: {iris.target_names[y_test[5].item()]}')
 <img width="599" height="378" alt="Screenshot 2026-11-28 105726" src="https://github.com/user-attachments/assets/eac4b600-acf5-49ca-974c-84f39a68d68b" />
 ### OUTPUT :
 
-## Confusion Matrix:
+### Confusion Matrix:
 
 <img width="599" height="378" alt="Screenshot 2026-11-28 105726" src="https://github.com/user-attachments/assets/b619c442-e9e4-4694-b110-3cb8c4f4e5c6" />
-## Classification Report:
+### Classification Report:
 
 <img width="398" height="233" alt="Screenshot 2026-11-28 105646" src="https://github.com/user-attachments/assets/5478080d-d814-4df1-b87a-ac834fd652d9" />
 ### New Sample Data Prediction:
 
 <img width="445" height="106" alt="Screenshot 2026-11-28 105915" src="https://github.com/user-attachments/assets/d4f4a5e4-c999-4681-a519-db3840e8cff1" />
 
-## RESULT
+### RESULT
 Thus, a neural network classification model was successfully developed and trained using Google colab
